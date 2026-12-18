@@ -1,1 +1,12 @@
-null
+{
+  "version": 1,
+  "sharing": {
+    "embedOrigins": [
+      "http://localhost:3000",
+      "https://smartsuite.feature.test2.als.app",
+      "https://smartsuite.staging.test2.als.app",
+      "https://smartsuite.staging.als.app",
+      "https://smartsuite.als.app"
+    ]
+  }
+}

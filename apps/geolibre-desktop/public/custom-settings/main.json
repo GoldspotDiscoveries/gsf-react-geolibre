@@ -1,0 +1,9 @@
+{
+  "uiProfile": {
+    "enabled": true,
+    "level": "beginner",
+    "hiddenMenus": ["project", "edit", "processing", "controls", "plugins"],
+    "hiddenDataSources": ["postgres", "mbtiles", "video"],
+    "hiddenPlugins": ["maplibre-gl-geoagent"]
+  }
+}
